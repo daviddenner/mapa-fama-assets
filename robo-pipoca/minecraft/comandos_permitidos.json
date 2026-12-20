@@ -1,0 +1,121 @@
+{
+  "_descricao": "Lista do que a IA pode executar no Minecraft Bedrock. O app valida cada comando contra esta lista antes de mandar para o jogo.",
+  "max_por_resposta": 8,
+  "summon": {
+    "max_quantidade": 5,
+    "mobs": {
+      "wolf": "lobo",
+      "cat": "gato",
+      "parrot": "papagaio",
+      "horse": "cavalo",
+      "pig": "porco",
+      "cow": "vaca",
+      "sheep": "ovelha",
+      "chicken": "galinha",
+      "rabbit": "coelho",
+      "fox": "raposa",
+      "panda": "panda",
+      "llama": "lhama",
+      "axolotl": "axolote",
+      "turtle": "tartaruga",
+      "bee": "abelha",
+      "iron_golem": "golem de ferro",
+      "snow_golem": "boneco de neve",
+      "allay": "allay",
+      "frog": "sapo",
+      "goat": "cabra",
+      "camel": "camelo",
+      "armadillo": "tatu",
+      "ocelot": "jaguatirica",
+      "mooshroom": "vaca cogumelo"
+    }
+  },
+  "give": {
+    "max_quantidade": 64,
+    "itens": {
+      "diamond_sword": "espada de diamante",
+      "diamond_pickaxe": "picareta de diamante",
+      "diamond_shovel": "pá de diamante",
+      "diamond_axe": "machado de diamante",
+      "diamond": "diamante",
+      "emerald": "esmeralda",
+      "gold_ingot": "barra de ouro",
+      "iron_ingot": "barra de ferro",
+      "cake": "bolo",
+      "cookie": "biscoito",
+      "apple": "maçã",
+      "golden_apple": "maçã dourada",
+      "bread": "pão",
+      "carrot": "cenoura",
+      "wheat": "trigo",
+      "bone": "osso",
+      "torch": "tocha",
+      "bow": "arco",
+      "arrow": "flecha",
+      "shield": "escudo",
+      "saddle": "sela",
+      "lead": "laço",
+      "oak_boat": "barco",
+      "bucket": "balde",
+      "diamond_helmet": "capacete de diamante",
+      "diamond_chestplate": "peitoral de diamante",
+      "diamond_leggings": "calça de diamante",
+      "diamond_boots": "botas de diamante",
+      "elytra": "elytra",
+      "ender_pearl": "pérola do fim",
+      "snowball": "bola de neve",
+      "egg": "ovo",
+      "poppy": "papoula",
+      "oak_planks": "tábuas de carvalho",
+      "glass": "vidro",
+      "cobblestone": "pedregulho",
+      "glowstone": "pedra luminosa"
+    }
+  },
+  "weather": ["clear", "rain", "thunder"],
+  "time_set": ["day", "night", "noon", "midnight", "sunrise", "sunset"],
+  "effect": {
+    "max_segundos": 120,
+    "max_nivel": 4,
+    "efeitos": {
+      "speed": "velocidade",
+      "jump_boost": "super pulo",
+      "night_vision": "visão noturna",
+      "levitation": "flutuar",
+      "slow_falling": "queda lenta",
+      "regeneration": "regeneração",
+      "invisibility": "invisibilidade",
+      "water_breathing": "respirar embaixo d'água",
+      "fire_resistance": "resistência ao fogo"
+    }
+  },
+  "tp": {
+    "max_distancia": 50
+  },
+  "blocos": [
+    "air",
+    "oak_planks",
+    "cobblestone",
+    "stone",
+    "glass",
+    "sandstone",
+    "glowstone",
+    "ice",
+    "gold_block",
+    "diamond_block",
+    "emerald_block",
+    "water",
+    "cake",
+    "torch",
+    "stone_bricks",
+    "quartz_block"
+  ],
+  "fill": {
+    "max_volume": 1500,
+    "max_distancia": 30
+  },
+  "setblock": {
+    "max_distancia": 30
+  },
+  "gamemode": ["creative", "survival", "adventure"]
+}

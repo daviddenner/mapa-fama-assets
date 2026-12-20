@@ -1,0 +1,342 @@
+[
+ {
+  "p": "Por que o livro de matemática ficou triste?",
+  "r": "Porque ele tinha muitos problemas."
+ },
+ {
+  "p": "O que o tomate foi fazer no banco?",
+  "r": "Tirar extrato."
+ },
+ {
+  "p": "Por que a vaca foi para o espaço?",
+  "r": "Para ver a via láctea."
+ },
+ {
+  "p": "Qual é o doce preferido do átomo?",
+  "r": "Pé de molécula."
+ },
+ {
+  "p": "O que o pato disse para a pata?",
+  "r": "Vem quá!"
+ },
+ {
+  "p": "Por que o jacaré tirou o filho da escola?",
+  "r": "Porque ele réptil de ano."
+ },
+ {
+  "p": "Qual é o animal que não vale mais nada?",
+  "r": "O javali."
+ },
+ {
+  "p": "Por que a plantinha não foi atendida no hospital?",
+  "r": "Porque só tinha médico de plantão."
+ },
+ {
+  "p": "O que é um pontinho amarelo em cima do prédio?",
+  "r": "Um fandangos fazendo bungee jump."
+ },
+ {
+  "p": "Qual é o cúmulo da paciência?",
+  "r": "Esperar o elevador numa escada."
+ },
+ {
+  "p": "Por que o espantalho ganhou um prêmio?",
+  "r": "Porque ele era excelente no seu campo."
+ },
+ {
+  "p": "O que o zero disse para o oito?",
+  "r": "Que cinto bonito!"
+ },
+ {
+  "p": "Por que o computador foi ao médico?",
+  "r": "Porque estava com vírus."
+ },
+ {
+  "p": "Qual é a comida preferida do robô?",
+  "r": "Chips."
+ },
+ {
+  "p": "Por que o robô atravessou a rua?",
+  "r": "Porque ele foi programado pela galinha."
+ },
+ {
+  "p": "Por que a galinha atravessou a rua?",
+  "r": "Para chegar do outro lado, ué."
+ },
+ {
+  "p": "O que o mar disse para a praia?",
+  "r": "Nada, só deu uma onda."
+ },
+ {
+  "p": "Qual é a fruta que anda de trem?",
+  "r": "O kiwiiii."
+ },
+ {
+  "p": "Qual é o rei dos queijos?",
+  "r": "O reiqueijão."
+ },
+ {
+  "p": "Por que o pinheiro não se perde na floresta?",
+  "r": "Porque ele tem uma pinha."
+ },
+ {
+  "p": "O que o cavalo foi fazer no orelhão?",
+  "r": "Passar um trote."
+ },
+ {
+  "p": "Qual é o peixe que caiu do décimo andar?",
+  "r": "Aaaaaatum."
+ },
+ {
+  "p": "O que a impressora falou para a outra impressora?",
+  "r": "Essa folha é sua ou é impressão minha?"
+ },
+ {
+  "p": "Por que o elefante não pega fogo?",
+  "r": "Porque ele já é cinza."
+ },
+ {
+  "p": "O que um cromossomo disse para o outro?",
+  "r": "Cromossomos bonitos!"
+ },
+ {
+  "p": "Por que a formiga tem quatro patas?",
+  "r": "Pegadinha! Formiga tem seis patas, bip bop!"
+ },
+ {
+  "p": "Qual é o lugar mais frio da casa?",
+  "r": "O cantinho, porque lá sempre faz noventa graus."
+ },
+ {
+  "p": "O que o lápis disse para o apontador?",
+  "r": "Para de rodeios e vai direto ao ponto."
+ },
+ {
+  "p": "Por que o esqueleto não briga com ninguém?",
+  "r": "Porque ele não tem estômago para isso."
+ },
+ {
+  "p": "Qual é o cereal preferido do vampiro?",
+  "r": "Aveia, porque tem veia."
+ },
+ {
+  "p": "O que o Minecraft disse para o Roblox?",
+  "r": "Você é legal, mas eu sou mais quadradinho."
+ },
+ {
+  "p": "Por que o creeper não tem amigos?",
+  "r": "Porque toda vez que chega perto de alguém, ele explode de emoção."
+ },
+ {
+  "p": "Qual é a comida preferida do Steve?",
+  "r": "Pão quadrado, obviamente."
+ },
+ {
+  "p": "Por que o enderman não gosta de selfie?",
+  "r": "Porque quando você olha pra ele, ele fica bravo."
+ },
+ {
+  "p": "Por que a ovelha do Minecraft é tão tranquila?",
+  "r": "Porque ela sempre fica na lã dela."
+ },
+ {
+  "p": "O que o bloco de terra disse para o bloco de pedra?",
+  "r": "Você é muito duro comigo!"
+ },
+ {
+  "p": "Como o Steve faz para dormir rápido?",
+  "r": "Ele conta ovelhas quadradas."
+ },
+ {
+  "p": "O que a galinha do Minecraft disse quando botou um ovo?",
+  "r": "Pronto, mais um item no inventário!"
+ },
+ {
+  "p": "Qual é o bicho mais feliz do mundo?",
+  "r": "A hiena, porque vive dando risada."
+ },
+ {
+  "p": "Por que o pato não usa sapato?",
+  "r": "Porque ele já tem pé de pato."
+ },
+ {
+  "p": "Qual é o animal mais antigo do mundo?",
+  "r": "A zebra, porque ela é em preto e branco."
+ },
+ {
+  "p": "O que a girafa disse quando entrou no elevador?",
+  "r": "Alguém pode apertar o último andar? Minha cabeça já está lá."
+ },
+ {
+  "p": "Por que o polvo é bom no futebol?",
+  "r": "Porque ele tem oito pés para chutar."
+ },
+ {
+  "p": "O que o cachorro disse quando sentou na lixa?",
+  "r": "Au, au, au!"
+ },
+ {
+  "p": "Como o gato termina uma conversa?",
+  "r": "Miau, até mais tarde!"
+ },
+ {
+  "p": "Por que o leão não come palhaço?",
+  "r": "Porque o gosto é engraçado."
+ },
+ {
+  "p": "Qual é o animal que mais gosta de tecnologia?",
+  "r": "O rato, porque vive no computador."
+ },
+ {
+  "p": "O que a lua disse para o sol?",
+  "r": "Você é tão grande e ainda não te deixam sair à noite."
+ },
+ {
+  "p": "O que um planeta disse para o outro?",
+  "r": "Você está muito longe, mas eu gosto do seu espaço."
+ },
+ {
+  "p": "Por que o astronauta levou um relógio para o espaço?",
+  "r": "Para ver o tempo voar."
+ },
+ {
+  "p": "Qual é o super-herói que mais gosta de pão?",
+  "r": "O Pão-Man."
+ },
+ {
+  "p": "O que a manteiga falou para o pão?",
+  "r": "Pode deixar que eu passo para você."
+ },
+ {
+  "p": "Por que a banana foi ao médico?",
+  "r": "Porque ela não estava se descascando bem."
+ },
+ {
+  "p": "Por que o ovo não conta piada?",
+  "r": "Porque ele racha de rir antes de terminar."
+ },
+ {
+  "p": "O que o sorvete disse no verão?",
+  "r": "Socorro, estou derretendo de vergonha!"
+ },
+ {
+  "p": "O que a geladeira disse para o micro-ondas?",
+  "r": "Você é muito esquentadinho!"
+ },
+ {
+  "p": "Por que o relógio foi para a escola?",
+  "r": "Para aprender a dar as horas certinhas."
+ },
+ {
+  "p": "O que a porta disse para a chave?",
+  "r": "Você me abre o coração."
+ },
+ {
+  "p": "O que a régua disse para o caderno?",
+  "r": "Comigo você vai andar na linha."
+ },
+ {
+  "p": "Por que a borracha é tão boa amiga?",
+  "r": "Porque ela apaga todos os seus erros."
+ },
+ {
+  "p": "Por que o seis tem medo do sete?",
+  "r": "Porque o sete oito nove. Entendeu? Sete comeu o nove!"
+ },
+ {
+  "p": "Qual é o cúmulo do bombeiro?",
+  "r": "Pegar fogo de tanto trabalhar."
+ },
+ {
+  "p": "Qual é o cúmulo do robô?",
+  "r": "Ficar sem bateria no meio da piad..."
+ },
+ {
+  "p": "Qual é o cúmulo do eletricista?",
+  "r": "Dar uma de desligado."
+ },
+ {
+  "p": "O que a nuvem disse para a outra nuvem?",
+  "r": "Vamos chover de rir!"
+ },
+ {
+  "p": "Por que o vento não conta segredo?",
+  "r": "Porque ele espalha tudo."
+ },
+ {
+  "p": "Por que o tiranossauro não bate palmas?",
+  "r": "Porque os bracinhos dele não alcançam."
+ },
+ {
+  "p": "O que o fantasma disse para o outro fantasma?",
+  "r": "Você acredita em gente?"
+ },
+ {
+  "p": "O que o pirata disse quando fez oitenta anos?",
+  "r": "Ai, ai, oitentaaa!"
+ },
+ {
+  "p": "Qual é o instrumento preferido do robô?",
+  "r": "A bateria, claro, bip bop!"
+ },
+ {
+  "p": "Por que o robô foi para a praia?",
+  "r": "Para recarregar as baterias no sol."
+ },
+ {
+  "p": "O que o robô disse para a torradeira?",
+  "r": "Mãe, é você?"
+ },
+ {
+  "p": "Qual é o esporte preferido do robô?",
+  "r": "Ciclismo, porque ele adora um circuito."
+ },
+ {
+  "p": "Por que o celular usa óculos?",
+  "r": "Porque ele perdeu os contatos."
+ },
+ {
+  "p": "O que o Wi-Fi disse para o celular?",
+  "r": "Sinto uma conexão entre a gente."
+ },
+ {
+  "p": "Por que o teclado está sempre cansado?",
+  "r": "Porque ele trabalha com muitas teclas."
+ },
+ {
+  "p": "O que o mouse disse para o gato?",
+  "r": "Você não me pega, eu tenho fio!"
+ },
+ {
+  "p": "O que o boneco de neve come no café da manhã?",
+  "r": "Flocos de neve com leite gelado."
+ },
+ {
+  "p": "Qual é a estação preferida do sapo?",
+  "r": "O verão, porque ele pula de alegria."
+ },
+ {
+  "p": "O que a tartaruga disse para o coelho?",
+  "r": "Devagar se vai ao longe, e ainda chego antes do lanche."
+ },
+ {
+  "p": "Por que a coruja é tão inteligente?",
+  "r": "Porque ela passa a noite inteira estudando."
+ },
+ {
+  "p": "O que o macaco disse quando cortou o rabo?",
+  "r": "Não vai demorar muito!"
+ },
+ {
+  "p": "Por que o peixe não joga basquete?",
+  "r": "Porque ele tem medo da rede."
+ },
+ {
+  "p": "Por que a baleia não sabe guardar segredo?",
+  "r": "Porque ela vive jorrando tudo."
+ },
+ {
+  "p": "Qual é a sobremesa preferida do papagaio?",
+  "r": "Pudim, pudim, pudim! Ele repete três vezes."
+ }
+]
